@@ -44,7 +44,7 @@ export const PACKAGES = [
     ],
     highlights: [
       'Core forest open-top 4x4 Gypsy safari drive',
-      'Barehipani (399m) & Joranda (181m) waterfalls',
+      'Barehipani (1,309 ft) & Joranda (594 ft) waterfalls',
       'Forest eco-cottage stay inside biosphere sanctuary',
       'All meals featuring authentic tribal Odia cuisine',
       'Forest entry permits & toll clearances managed'
