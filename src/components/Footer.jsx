@@ -141,9 +141,13 @@ export default function Footer() {
                 <MapPin className="w-4 h-4 text-forest-400 shrink-0 mt-0.5" />
                 <span>Baripada Office, Near Bhanjpur, Mayurbhanj, Odisha 757001</span>
               </p>
-              <p className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-forest-400 shrink-0" />
-                <a href="tel:+919437266828" className="hover:text-white">+91 94372 66828 / +91 80188 68898</a>
+              <p className="flex items-start gap-2">
+                <Phone className="w-4 h-4 text-forest-400 shrink-0 mt-0.5" />
+                <span>
+                  <a href="tel:+919437266828" className="hover:text-white transition-colors">+91 94372 66828</a>
+                  {' / '}
+                  <a href="tel:+918018868898" className="hover:text-white transition-colors">+91 80188 68898</a>
+                </span>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-forest-400 shrink-0" />

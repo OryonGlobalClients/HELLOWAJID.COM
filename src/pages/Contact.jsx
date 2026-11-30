@@ -348,7 +348,9 @@ export default function Contact() {
                   <div>
                     <span className="text-[10px] sm:text-[11px] uppercase tracking-wider text-cream-400/70 block">Phone & WhatsApp</span>
                     <p className="text-xs sm:text-sm font-medium text-cream-100 mt-0.5">
-                      +91 94372 66828 / +91 80188 68898
+                      <a href="tel:+919437266828" className="hover:text-forest-300 transition-colors">+91 94372 66828</a>
+                      {' / '}
+                      <a href="tel:+918018868898" className="hover:text-forest-300 transition-colors">+91 80188 68898</a>
                     </p>
                     <p className="text-[11px] text-forest-400 mt-0.5">
                       Mon - Sun: 7:00 AM – 9:00 PM IST
