@@ -27,8 +27,15 @@ export default function Footer() {
           {/* Brand info */}
           <div className="sm:col-span-2 space-y-3 sm:space-y-4">
             <Link to="/" className="flex items-center space-x-2.5 sm:space-x-3 text-left">
-              <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-forest-700/50 border border-forest-500/40 flex items-center justify-center shrink-0">
-                <Compass className="w-4 h-4 sm:w-5 sm:h-5 text-cream-100" />
+              <div className="relative shrink-0">
+                <span className="absolute -inset-1 rounded-full bg-forest-400/35 blur-md animate-pulse pointer-events-none" />
+                <div className="relative w-9 h-9 sm:w-10 sm:h-10 rounded-full overflow-hidden border border-forest-400/60 ring-2 ring-forest-400/25 shadow-[0_0_18px_rgba(74,222,128,0.55)] flex items-center justify-center">
+                  <img
+                    src="/images/similipal-logo.png"
+                    alt="Hello Tour and Travels Similipal Logo"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
               <div className="flex flex-col">
                 <span className="font-serif text-lg sm:text-xl font-bold tracking-wider text-cream-100 flex items-center gap-1.5">

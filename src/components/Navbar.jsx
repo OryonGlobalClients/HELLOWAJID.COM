@@ -61,8 +61,15 @@ export default function Navbar() {
           <div className="flex items-center justify-between">
             {/* Logo */}
             <Link to="/" className="group flex items-center space-x-2.5 sm:space-x-3 text-left">
-              <div className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-gradient-to-br from-forest-600 via-forest-700 to-forest-900 border border-forest-400/30 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300 shrink-0">
-                <Compass className="w-5 h-5 sm:w-6 sm:h-6 text-cream-200 group-hover:rotate-45 transition-transform duration-500" />
+              <div className="relative shrink-0">
+                <span className="absolute -inset-1 rounded-full bg-forest-400/40 blur-md animate-pulse pointer-events-none" />
+                <div className="relative w-9 h-9 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-forest-400/70 ring-2 ring-forest-400/30 shadow-[0_0_20px_rgba(74,222,128,0.6)] group-hover:shadow-[0_0_28px_rgba(74,222,128,0.9)] flex items-center justify-center group-hover:scale-105 transition-all duration-300">
+                  <img
+                    src="/images/similipal-logo.png"
+                    alt="Hello Tour and Travels Similipal Logo"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
               <div className="flex flex-col">
                 <span className="font-serif text-lg sm:text-2xl font-bold tracking-wider text-cream-100 flex items-center gap-1.5">
