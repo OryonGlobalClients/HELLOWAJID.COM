@@ -85,9 +85,9 @@ export const DESTINATIONS = [
     category: 'wildlife',
     categoryLabel: 'Wildlife & Nature',
     location: 'Jashipur, Mayurbhanj',
-    image: '/images/destinations/ramatirtha.jpg',
+    image: '/images/gallery/ramatirtha-crocodile.jpg',
     gallery: [
-      '/images/destinations/ramatirtha.jpg',
+      '/images/gallery/ramatirtha-crocodile.jpg',
       '/images/Similipal/repts.jpg'
     ],
     tagline: 'Perennial Riverbanks of the Endangered Mugger Crocodile',
