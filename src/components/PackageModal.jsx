@@ -153,14 +153,16 @@ export default function PackageModal({ pkg, onClose }) {
                 >
                   Close
                 </button>
-                <Link
-                  to={`/contact?package=${encodeURIComponent(pkg.title)}`}
+                <a
+                  href={`https://wa.me/918018868898?text=${encodeURIComponent(`Hello, I am interested in booking the "${pkg.title}" (${pkg.duration}, starting from ${pkg.price} ${pkg.perPerson}). Please share availability and booking details.`)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={onClose}
                   className="w-1/2 sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-forest-500 to-forest-600 hover:from-forest-400 text-white text-xs font-semibold uppercase tracking-wider shadow-lg touch-manipulation"
                 >
                   <span>Book Package</span>
                   <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
+                </a>
               </div>
             </div>
           </div>
