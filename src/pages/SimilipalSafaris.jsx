@@ -25,8 +25,6 @@ export default function SimilipalSafaris() {
       duration: '3 - 4 Hours',
       timing: 'Morning: 6:00 AM - 9:00 AM | Afternoon: 3:00 PM - 6:00 PM',
       capacity: 'Up to 6 Persons / Vehicle',
-      price: '₹3,800',
-      priceUnit: 'per vehicle',
       image: '/images/destinations/royal-bengal-tiger.jpg',
       badge: 'Most Popular',
       overview: 'Rugged open-top 4x4 expedition through core sal trails, deep waterholes, and the famous Chahala salt-lick where melanistic tigers and leopards roam.',
@@ -46,8 +44,6 @@ export default function SimilipalSafaris() {
       duration: '6 - 7 Hours',
       timing: 'Full Day Expedition (6:00 AM - 5:00 PM)',
       capacity: 'Up to 6 Persons / Vehicle',
-      price: '₹4,500',
-      priceUnit: 'per vehicle',
       image: '/images/destinations/barehipani.jpg',
       badge: 'Twin Waterfall Trail',
       overview: 'Journey across scenic cliff passes to witness the thunderous 399m two-tiered Barehipani Falls with rainbows and the misty 181m gorge of Joranda Falls.',
@@ -258,14 +254,16 @@ export default function SimilipalSafaris() {
                 </div>
 
                 {/* Footer Tariff & Actions */}
-                <div className="pt-4 border-t border-forest-800/60 flex items-center justify-between gap-4">
-                  <div>
-                    <span className="text-[10px] uppercase tracking-wider text-cream-400/80 block">All-Inclusive Tariff</span>
-                    <div className="flex items-baseline gap-1.5">
-                      <span className="font-serif text-2xl sm:text-3xl font-bold text-forest-300">{safari.price}</span>
-                      <span className="text-xs text-cream-400/70">{safari.priceUnit}</span>
+                <div className={`pt-4 border-t border-forest-800/60 flex items-center gap-4 ${safari.price ? 'justify-between' : 'justify-end'}`}>
+                  {safari.price && (
+                    <div>
+                      <span className="text-[10px] uppercase tracking-wider text-cream-400/80 block">All-Inclusive Tariff</span>
+                      <div className="flex items-baseline gap-1.5">
+                        <span className="font-serif text-2xl sm:text-3xl font-bold text-forest-300">{safari.price}</span>
+                        <span className="text-xs text-cream-400/70">{safari.priceUnit}</span>
+                      </div>
                     </div>
-                  </div>
+                  )}
 
                   <div className="flex items-center gap-2.5">
                     <button
