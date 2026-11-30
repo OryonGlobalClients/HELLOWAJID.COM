@@ -263,9 +263,9 @@ export const DESTINATIONS = [
     category: 'beaches',
     categoryLabel: 'Beaches & Lakes',
     location: 'Konark, Odisha',
-    image: '/images/destinations/chandrabhaga.jpg',
+    image: '/images/gallery/chandrabhaga-beach.jpg',
     gallery: [
-      '/images/destinations/chandrabhaga.jpg',
+      '/images/gallery/chandrabhaga-beach.jpg',
       '/images/destinations/puri-beach.png'
     ],
     tagline: 'Serene Marine Shoreline of the Ancient Sun Temple',
