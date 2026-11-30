@@ -105,7 +105,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link to="/destinations" className="hover:text-white transition-colors py-1 block">
-                  Barehipani Waterfall (399m)
+                  Barehipani Waterfall (1,309 ft)
                 </Link>
               </li>
               <li>
