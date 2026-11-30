@@ -425,7 +425,7 @@ export default function Admin() {
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="font-serif font-bold text-white text-base sm:text-lg">Odisha Tourism</span>
+                <span className="font-serif font-bold text-white text-base sm:text-lg">Hello Tour & Travels</span>
                 <span className="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-forest-600/80 text-white">
                   Admin
                 </span>

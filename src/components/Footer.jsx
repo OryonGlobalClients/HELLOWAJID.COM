@@ -31,8 +31,8 @@ export default function Footer() {
                 <Compass className="w-4 h-4 sm:w-5 sm:h-5 text-cream-100" />
               </div>
               <div className="flex flex-col">
-                <span className="font-serif text-lg sm:text-xl font-bold tracking-wider text-cream-100">
-                  ODISHA <span className="text-forest-400 font-sans text-[10px] sm:text-xs uppercase tracking-widest">Travel</span>
+                <span className="font-serif text-lg sm:text-xl font-bold tracking-wider text-cream-100 flex items-center gap-1.5">
+                  HELLO <span className="text-forest-400 font-sans text-[10px] sm:text-xs tracking-widest uppercase font-semibold px-1.5 py-0.5 rounded bg-forest-950/80 border border-forest-700/50">TOUR AND TRAVELS</span>
                 </span>
                 <span className="text-[9px] sm:text-[10px] tracking-[0.2em] text-cream-300/60 uppercase">
                   Similipal National Park
@@ -181,7 +181,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="pt-6 sm:pt-8 border-t border-forest-900/70 flex flex-col sm:flex-row items-center justify-between text-[11px] sm:text-xs text-cream-400/50 gap-3 text-center sm:text-left">
-          <p>© {new Date().getFullYear()} Odisha Tour & Travel. Similipal National Park Eco-Initiative. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Hello Tour & Travels. Similipal National Park Eco-Initiative. All rights reserved.</p>
           <div className="flex items-center justify-center gap-4">
             <Link
               to="/admin"

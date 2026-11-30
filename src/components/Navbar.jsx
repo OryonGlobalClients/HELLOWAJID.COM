@@ -66,7 +66,7 @@ export default function Navbar() {
               </div>
               <div className="flex flex-col">
                 <span className="font-serif text-lg sm:text-2xl font-bold tracking-wider text-cream-100 flex items-center gap-1.5">
-                  HELLO <span className="text-forest-400 font-sans text-[10px] sm:text-xs tracking-widest uppercase font-semibold px-1.5 py-0.5 rounded bg-forest-950/80 border border-forest-700/50">Tours and Travels</span>
+                  HELLO <span className="text-forest-400 font-sans text-[10px] sm:text-xs tracking-widest uppercase font-semibold px-1.5 py-0.5 rounded bg-forest-950/80 border border-forest-700/50">TOUR AND TRAVELS</span>
                 </span>
                 <span className="text-[9px] sm:text-[10px] tracking-[0.2em] text-cream-300/70 uppercase font-medium">
                   Similipal & Beyond
