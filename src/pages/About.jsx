@@ -188,7 +188,7 @@ export default function About() {
               </p>
               <div className="pt-2">
                 <Link
-                  to="/destinations"
+                  to="/explore-similipal"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-forest-600 hover:bg-forest-500 text-white font-semibold text-xs uppercase tracking-wider transition-all"
                 >
                   <span>Explore Similipal Safaris</span>

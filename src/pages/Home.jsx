@@ -267,7 +267,7 @@ export default function Home() {
 
                 <div className="pt-2 flex flex-wrap items-center gap-3 sm:gap-5">
                   <Link
-                    to="/similipal-safaris"
+                    to="/explore-similipal"
                     className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-forest-300 hover:text-white transition-colors group cursor-pointer touch-manipulation"
                   >
                     <span>Explore Similipal Safaris</span>
