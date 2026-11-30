@@ -3,7 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { 
   Mail, Phone, MapPin, Send, CheckCircle2, Clock, 
-  ShieldCheck, HelpCircle, Compass, Calendar, Users 
+  ShieldCheck, HelpCircle, Compass, Calendar, Users, MessageCircle 
 } from 'lucide-react';
 import { DESTINATIONS } from '../data/destinations';
 
@@ -37,8 +37,37 @@ export default function Contact() {
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
+  const WHATSAPP_NUMBER = '918018868898';
+  const CONTACT_EMAIL = 'wajidhossain828@gmail.com';
+
+  const buildInquiryText = () =>
+    [
+      'Hello Tour and Travels - New Travel Inquiry',
+      '',
+      `Name: ${formData.fullName}`,
+      `Email: ${formData.email}`,
+      `Phone: ${formData.phone}`,
+      `Destination / Tour: ${formData.destination || 'Not specified'}`,
+      `Travel Date: ${formData.travelDate || 'Flexible'}`,
+      `Travellers: ${formData.travellers}`,
+      `Message: ${formData.message || 'N/A'}`,
+    ].join('\n');
+
+  const getWhatsAppUrl = () =>
+    `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildInquiryText())}`;
+
+  const getMailtoUrl = () => {
+    const subject = encodeURIComponent(
+      `New Travel Inquiry from ${formData.fullName || 'Traveler'} - ${formData.destination || 'Odisha Tour'}`
+    );
+    const body = encodeURIComponent(buildInquiryText());
+    return `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+  };
+
   const handleSubmit = (e) => {
     e.preventDefault();
+    window.open(getWhatsAppUrl(), '_blank', 'noopener,noreferrer');
+    window.location.href = getMailtoUrl();
     setSubmitted(true);
   };
 
@@ -107,8 +136,26 @@ export default function Contact() {
                     Inquiry Received!
                   </h3>
                   <p className="text-xs sm:text-sm text-cream-200/80 leading-relaxed max-w-md mx-auto">
-                    Thank you, <span className="text-white font-medium">{formData.fullName || 'Traveler'}</span>. Our Similipal expedition coordinator has received your request for <span className="text-forest-300 font-medium">{formData.destination || 'Odisha'}</span> and will contact you shortly via email and phone.
+                    Thank you, <span className="text-white font-medium">{formData.fullName || 'Traveler'}</span>. Our Similipal expedition coordinator has received your request for <span className="text-forest-300 font-medium">{formData.destination || 'Odisha'}</span>. You can also resend directly via WhatsApp or Email below.
                   </p>
+                  <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
+                    <a
+                      href={getWhatsAppUrl()}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-[#05140a] text-xs font-bold uppercase tracking-wider transition-colors touch-manipulation"
+                    >
+                      <MessageCircle className="w-4 h-4" />
+                      <span>Send via WhatsApp</span>
+                    </a>
+                    <a
+                      href={getMailtoUrl()}
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-forest-800 hover:bg-forest-700 border border-forest-600/60 text-white text-xs font-semibold uppercase tracking-wider transition-colors touch-manipulation"
+                    >
+                      <Mail className="w-4 h-4" />
+                      <span>Send via Email</span>
+                    </a>
+                  </div>
                   <button
                     onClick={() => {
                       setSubmitted(false);
