@@ -99,7 +99,7 @@ export default function PackageModal({ pkg, onClose }) {
                 </div>
 
                 <div className="mt-3 pt-2.5 border-t border-forest-900 flex flex-wrap items-center justify-between gap-2 text-[11px] text-cream-300/80">
-                  <span>• Extra 1 Person – <strong className="text-forest-200">₹1,500/-</strong></span>
+                  <span>• Extra 1 Person – <strong className="text-forest-200">₹2,000/-</strong></span>
                   <span>• Guide Charges Extra</span>
                   <span>• Inquiries: <a href="tel:+919437266828" className="text-forest-300 underline font-mono">9437266828</a></span>
                 </div>

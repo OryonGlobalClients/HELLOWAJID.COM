@@ -109,7 +109,7 @@ export default function SimilipalTariffTable({ className = '' }) {
           </p>
           <p className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-forest-400" />
-            <span>Extra 1 Person – <strong className="text-forest-200">₹1,500/-</strong></span>
+            <span>Extra 1 Person – <strong className="text-forest-200">₹2,000/-</strong></span>
           </p>
           <p className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-forest-400" />
