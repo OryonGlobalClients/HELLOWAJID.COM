@@ -23,15 +23,15 @@ export const TOUR_OPERATOR_INFO = {
 export const PACKAGES = [
   {
     id: 'similipal-1n2d',
-    title: 'Similipal Tiger Reserve Tour (1 Night 2 Days)',
-    duration: '1 Night / 2 Days',
+    title: 'Similipal Tiger Reserve Tour (2 Days 1 Night)',
+    duration: '2 Days / 1 Night',
     durationKey: '1n2d',
     badge: 'Popular Weekend Trip',
-    price: '₹4,500',
+    price: '₹7,000',
     maxPrice: '₹7,000',
-    perPerson: 'per head onwards (+ 5% GST)',
+    perPerson: 'per head for 2 people • more packages inside (+ 5% GST)',
     image: '/images/destinations/similipal.jpg',
-    description: 'An exhilarating introduction to Similipal National Park. Experience dense sal forests, Barehipani twin falls, guided 4x4 wildlife safari, and eco-cottage stay inside the biosphere.',
+    description: 'An exhilarating introduction to Similipal National Park. Experience dense sal forests, Barehipani, Joranda & Uski waterfalls, wildlife sightings, and eco-cottage stay inside the biosphere.',
     rates: [
       { persons: 2, price: '₹7,000' },
       { persons: 4, price: '₹5,500' },
@@ -43,14 +43,12 @@ export const PACKAGES = [
       { persons: 16, price: '₹4,500' }
     ],
     highlights: [
-      'Core forest open-top 4x4 Gypsy safari drive',
-      'Barehipani (1,309 ft) & Joranda (594 ft) waterfalls',
+      'Barehipani (1,309 ft), Joranda (594 ft) & Uski waterfalls',
       'Forest eco-cottage stay inside biosphere sanctuary',
-      'All meals featuring authentic tribal Odia cuisine',
-      'Forest entry permits & toll clearances managed'
+      'All meals featuring authentic tribal Odia cuisine'
     ],
     itinerary: [
-      { day: 'Day 1', plan: 'Entry from Pithabata/Jashipur gate, check-in to forest eco-cottage, afternoon jungle tracking safari, visit Barehipani Waterfall.' },
+      { day: 'Day 1', plan: 'Entry from Pithabata/Jashipur gate, check-in to forest eco-cottage, afternoon jungle trail, visit Barehipani & Uski waterfalls.' },
       { day: 'Day 2', plan: 'Early morning birding walk, Joranda Falls viewpoint, Chahala salt-lick wildlife sighting, return departure.' }
     ]
   },

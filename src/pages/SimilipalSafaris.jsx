@@ -63,16 +63,15 @@ export default function SimilipalSafaris() {
       duration: '2 Days / 1 Night',
       timing: 'Check-in 10:00 AM (Day 1) to Departure 4:00 PM (Day 2)',
       capacity: '2 - 16 Persons (Group Tiers)',
-      price: '₹4,500',
-      priceUnit: 'per head onwards (+ 5% GST)',
+      price: '₹7,000',
+      priceUnit: 'per head for 2 people • more packages inside (+ 5% GST)',
       image: '/images/hero/hero-melanistic-tiger.jpg',
       badge: 'Signature Tour',
-      overview: 'Complete wilderness experience including night stay in authentic forest rest house cottages inside the biosphere, 4x4 Gypsy safari drive, and tribal cuisine.',
+      overview: 'Complete wilderness experience including night stay in authentic forest rest house cottages inside the biosphere, Barehipani, Joranda & Uski waterfalls, and tribal cuisine.',
       highlights: [
         'Eco-cottage stay inside biosphere at Jamuani / Gurguria',
-        'Core jungle tracking safaris with native Mayurbhanj naturalist',
         'All authentic Odia tribal meals included',
-        'Barehipani & Joranda waterfalls visit'
+        'Barehipani, Joranda & Uski waterfalls visit'
       ],
       packageRef: 'similipal-1n2d'
     },
