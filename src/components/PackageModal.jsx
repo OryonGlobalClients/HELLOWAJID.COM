@@ -61,10 +61,14 @@ export default function PackageModal({ pkg, onClose }) {
                   <Clock className="w-3.5 h-3.5 text-forest-400" />
                   {pkg.duration}
                 </span>
-                <span>•</span>
-                <span className="font-semibold text-forest-300 text-sm sm:text-base">
-                  {pkg.price} <span className="text-[10px] sm:text-xs font-normal text-cream-400">{pkg.rates && pkg.rates.length > 0 ? '/ person' : `• ${pkg.perPerson}`}</span>
-                </span>
+                {pkg.price && (
+                  <>
+                    <span>•</span>
+                    <span className="font-semibold text-forest-300 text-sm sm:text-base">
+                      {pkg.price} <span className="text-[10px] sm:text-xs font-normal text-cream-400">{pkg.rates && pkg.rates.length > 0 ? '/ person' : `• ${pkg.perPerson}`}</span>
+                    </span>
+                  </>
+                )}
               </div>
             </div>
           </div>
@@ -154,7 +158,7 @@ export default function PackageModal({ pkg, onClose }) {
                   Close
                 </button>
                 <a
-                  href={`https://wa.me/918018868898?text=${encodeURIComponent(`Hello, I am interested in booking the "${pkg.title}" (${pkg.duration}, starting from ${pkg.price} ${pkg.perPerson}). Please share availability and booking details.`)}`}
+                  href={`https://wa.me/918018868898?text=${encodeURIComponent(`Hello, I am interested in booking the "${pkg.title}" (${pkg.duration}${pkg.price ? `, starting from ${pkg.price} ${pkg.perPerson}` : ''}). Please share availability and booking details.`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={onClose}

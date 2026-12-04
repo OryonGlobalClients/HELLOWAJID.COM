@@ -126,7 +126,7 @@ export const PACKAGES = [
     title: 'Similipal Day Safari (7 - 8 Hours)',
     duration: '7 - 8 Hours',
     durationKey: 'day-safari',
-    badge: 'Full-Day Safari',
+    badge: 'Day Safari',
     price: '₹7,500',
     maxPrice: '₹7,500',
     perPerson: 'for 6–7 persons (Vehicle & Guide Included • Lunch Excluded)',
@@ -144,6 +144,30 @@ export const PACKAGES = [
       { day: 'Morning', plan: 'Boarding in Bolero or Scorpio (6–7 persons), vehicle permission clearance, and entry into Similipal.' },
       { day: 'Midday', plan: 'Explore Maha Sala, Champa Brukhya, Uski Waterfall, Barehipani (1,309 ft) & Joranda (594 ft) waterfalls along with Similipal flora, fauna & tribal life (lunch excluded).' },
       { day: 'Evening', plan: 'Scenic return drive through sal canopies and tour completion after 7–8 hours.' }
+    ]
+  },
+  {
+    id: 'similipal-4x4-jungle-safari',
+    title: '4x4 Jungle Safari & Tiger Spotting',
+    duration: 'Core Jungle Drive',
+    durationKey: '4x4-safari',
+    badge: 'Tiger Zone Safari',
+    price: '',
+    maxPrice: '',
+    perPerson: '',
+    image: '/images/destinations/royal-bengal-tiger.jpg',
+    description: 'Open-top 4x4 Gypsy expedition deep into Similipal’s core sal forest trails and Chahala salt-lick meadows for Royal Bengal Tiger & rare melanistic tiger spotting.',
+    rates: [],
+    highlights: [
+      'Open-top 4x4 Gypsy drive into core tiger zone',
+      'Royal Bengal & rare melanistic tiger spotting trails',
+      'Chahala meadow & salt-lick wildlife observation tower',
+      'Experienced native Mayurbhanj wildlife tracker guide'
+    ],
+    itinerary: [
+      { day: 'Entry', plan: 'Board open-top 4x4 Gypsy with forest entry clearance and native wildlife tracker guide.' },
+      { day: 'Core Zone', plan: 'Navigate deep sal forest corridors, waterholes, and Chahala salt-lick for tiger and wildlife spotting.' },
+      { day: 'Return', plan: 'Scenic exit drive through the reserve with wildlife photography stops.' }
     ]
   }
 ];

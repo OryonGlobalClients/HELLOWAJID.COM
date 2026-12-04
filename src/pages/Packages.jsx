@@ -108,18 +108,20 @@ export default function Packages() {
                 </div>
 
                 {/* Price and Action Buttons */}
-                <div className="pt-4 sm:pt-5 border-t border-forest-800/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4">
-                  <div>
-                    <span className="text-[10px] sm:text-[11px] uppercase tracking-wider text-cream-400/60 block">Starting From</span>
-                    <div className="flex items-baseline gap-1.5">
-                      <span className="font-serif text-2xl sm:text-3xl font-black text-forest-300">
-                        {pkg.price}
-                      </span>
-                      <span className="text-[11px] sm:text-xs text-cream-400/80 font-normal">
-                        {pkg.perPerson}
-                      </span>
+                <div className={`pt-4 sm:pt-5 border-t border-forest-800/80 flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-4 ${pkg.price ? 'justify-between' : 'sm:justify-end'}`}>
+                  {pkg.price && (
+                    <div>
+                      <span className="text-[10px] sm:text-[11px] uppercase tracking-wider text-cream-400/60 block">Starting From</span>
+                      <div className="flex items-baseline gap-1.5">
+                        <span className="font-serif text-2xl sm:text-3xl font-black text-forest-300">
+                          {pkg.price}
+                        </span>
+                        <span className="text-[11px] sm:text-xs text-cream-400/80 font-normal">
+                          {pkg.perPerson}
+                        </span>
+                      </div>
                     </div>
-                  </div>
+                  )}
 
                   <div className="flex items-center gap-2 sm:gap-3 w-full sm:w-auto">
                     {/* View Details button */}
@@ -133,7 +135,7 @@ export default function Packages() {
 
                     {/* Book Now button */}
                     <a
-                      href={`https://wa.me/918018868898?text=${encodeURIComponent(`Hello, I am interested in booking the "${pkg.title}" (${pkg.duration}, starting from ${pkg.price} ${pkg.perPerson}). Please share availability and booking details.`)}`}
+                      href={`https://wa.me/918018868898?text=${encodeURIComponent(`Hello, I am interested in booking the "${pkg.title}" (${pkg.duration}${pkg.price ? `, starting from ${pkg.price} ${pkg.perPerson}` : ''}). Please share availability and booking details.`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-1/2 sm:w-auto px-5 py-2.5 rounded-full bg-gradient-to-r from-forest-500 to-forest-600 hover:from-forest-400 text-white text-xs font-semibold uppercase tracking-wider shadow-lg flex items-center justify-center gap-1.5 transition-all touch-manipulation active:scale-[0.98]"
