@@ -54,15 +54,15 @@ export const PACKAGES = [
   },
   {
     id: 'similipal-2n3d',
-    title: 'Similipal Tiger Reserve Tour (2 Nights 3 Days)',
-    duration: '2 Nights / 3 Days',
+    title: 'Similipal Tiger Reserve Tour (3 Days 2 Nights)',
+    duration: '3 Days / 2 Nights',
     durationKey: '2n3d',
     badge: 'Best Wildlife Safari',
-    price: '₹8,000',
+    price: '₹11,000',
     maxPrice: '₹11,000',
-    perPerson: 'per head onwards (+ 5% GST)',
+    perPerson: 'per head for 2 people • more packages inside (+ 5% GST)',
     image: '/images/destinations/royal-bengal-tiger.jpg',
-    description: 'The definitive deep-forest expedition covering Similipal’s core trails, tiger territory, orchid sanctuaries, pine valleys, and remote waterfalls.',
+    description: 'The definitive deep-forest expedition covering Similipal’s core trails, tiger territory, orchid sanctuaries, pine valleys, and Barehipani, Joranda & Uski waterfalls.',
     rates: [
       { persons: 2, price: '₹11,000' },
       { persons: 4, price: '₹9,000' },
@@ -74,29 +74,29 @@ export const PACKAGES = [
       { persons: 16, price: '₹8,000' }
     ],
     highlights: [
-      'Two full-day 4x4 jungle tracking safaris in core tiger zone',
-      'Exclusive sunrise safari at Chahala meadow & observation tower',
+      'Barehipani (1,309 ft), Joranda (594 ft) & Uski waterfalls',
+      'Exclusive sunrise visit at Chahala meadow & observation tower',
       'Visit to Gurguria orchidarium, herbal garden & pine valley',
       'Night stargazing amidst untouched sal canopies',
       'Private bonfire & authentic Odia tribal cuisine'
     ],
     itinerary: [
       { day: 'Day 1', plan: 'Arrival in Baripada/Jashipur, transfer to Jamuani/Gurguria eco-resort, sunset nature trail walk, tribal dinner.' },
-      { day: 'Day 2', plan: 'Full day safari: Chahala wildlife post, Barehipani waterfalls, Joranda plunge pool viewpoint, campfire evening.' },
+      { day: 'Day 2', plan: 'Full day exploration: Chahala wildlife post, Barehipani, Joranda & Uski waterfalls, campfire evening.' },
       { day: 'Day 3', plan: 'Morning visit to Gurguria pine forest & orchidarium with 90+ orchid species, souvenir stop, return departure.' }
     ]
   },
   {
     id: 'similipal-3n4d',
-    title: 'Similipal Tiger Reserve Tour (3 Nights 4 Days)',
-    duration: '3 Nights / 4 Days',
+    title: 'Similipal Tiger Reserve Tour (4 Days 3 Nights)',
+    duration: '4 Days / 3 Nights',
     durationKey: '3n4d',
     badge: 'Complete Deep Wilderness',
-    price: '₹11,500',
+    price: '₹16,000',
     maxPrice: '₹16,000',
-    perPerson: 'per head onwards (+ 5% GST)',
+    perPerson: 'per head for 2 people • more packages inside (+ 5% GST)',
     image: '/images/destinations/barehipani.jpg',
-    description: 'Comprehensive 4-day grand circuit covering the entire Mayurbhanj biosphere reserve: Devasthali grasslands, waterfalls, Ramatirtha crocodile sanctuary, and remote tribal valleys.',
+    description: 'Comprehensive 4-day grand circuit covering the entire Mayurbhanj biosphere reserve: Devasthali grasslands, Barehipani, Joranda & Uski waterfalls, Ramatirtha crocodile sanctuary, and remote tribal valleys.',
     rates: [
       { persons: 2, price: '₹16,000' },
       { persons: 4, price: '₹13,000' },
@@ -108,15 +108,15 @@ export const PACKAGES = [
       { persons: 16, price: '₹11,500' }
     ],
     highlights: [
-      'Three extensive open 4x4 Gypsy jungle safaris across core zones',
-      'Complete coverage of Barehipani, Joranda, Chahala & Devasthali',
+      'Barehipani (1,309 ft), Joranda (594 ft) & Uski waterfalls',
+      'Complete coverage of Chahala, Devasthali & Gurguria',
       'Visit to Ramatirtha Mugger Crocodile Sanctuary & Khairi riverbank',
       'Stargazing in pristine zero-light-pollution forest canopy',
       '3 Nights eco-camp stay at Jamuani, Barehipani or Gurguria with all meals'
     ],
     itinerary: [
       { day: 'Day 1', plan: 'Arrival and entry into Similipal. Check-in to forest cottage, afternoon acclimatization nature walk along river bed.' },
-      { day: 'Day 2', plan: 'Full-day core safari: Chahala meadows, salt lick tiger tracking, and Barehipani 399m cascading falls.' },
+      { day: 'Day 2', plan: 'Full-day core exploration: Chahala meadows, salt lick tiger tracking, and Barehipani & Uski cascading falls.' },
       { day: 'Day 3', plan: 'Explore Joranda Falls canyon gorge, Gurguria pine forest, orchidarium, and evening tribal folklore.' },
       { day: 'Day 4', plan: 'Morning wildlife drive, visit Ramatirtha crocodile breeding project, departure with unforgettable memories.' }
     ]
