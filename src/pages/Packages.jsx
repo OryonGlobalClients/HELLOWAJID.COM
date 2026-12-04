@@ -6,6 +6,7 @@ import { useData } from '../context/DataContext';
 import PackageModal from '../components/PackageModal';
 import SimilipalTariffTable from '../components/SimilipalTariffTable';
 
+
 export default function Packages() {
   const { packages } = useData();
   const [selectedPackage, setSelectedPackage] = useState(null);
