@@ -120,5 +120,30 @@ export const PACKAGES = [
       { day: 'Day 3', plan: 'Explore Joranda Falls canyon gorge, Gurguria pine forest, orchidarium, and evening tribal folklore.' },
       { day: 'Day 4', plan: 'Morning wildlife drive, visit Ramatirtha crocodile breeding project, departure with unforgettable memories.' }
     ]
+  },
+  {
+    id: 'similipal-day-safari',
+    title: 'Similipal Day Safari (Jashipur Pickup & Drop)',
+    duration: '7 - 8 Hours',
+    durationKey: 'day-safari',
+    badge: 'Full-Day Safari',
+    price: '₹7,500',
+    maxPrice: '₹7,500',
+    perPerson: 'for 6–7 persons (Vehicle & Guide Included • Lunch Excluded)',
+    image: '/images/destinations/chahala.jpg',
+    description: 'A 7 to 8 hour guided Similipal Day Safari with pickup and drop from Jashipur in a Bolero or Scorpio. Explore Maha Sala, Champa Brukhya, Uski, Barehipani & Joranda waterfalls along with Similipal flora, fauna, and tribal heritage.',
+    rates: [],
+    highlights: [
+      'Pickup & drop from Jashipur (6–7 persons • Bolero or Scorpio)',
+      'Maha Sala, Champa Brukhya & Uski, Barehipani & Joranda waterfalls',
+      'Similipal flora, fauna & tribal heritage exploration',
+      'Includes vehicle permission & guide charges',
+      'Lunch excluded'
+    ],
+    itinerary: [
+      { day: 'Morning', plan: 'Pickup from Jashipur in Bolero or Scorpio (6–7 persons), vehicle permission clearance, and entry into Similipal.' },
+      { day: 'Midday', plan: 'Explore Maha Sala, Champa Brukhya, Uski Waterfall, Barehipani (1,309 ft) & Joranda (594 ft) waterfalls along with Similipal flora, fauna & tribal life (lunch excluded).' },
+      { day: 'Evening', plan: 'Scenic return drive through sal canopies and drop-off at Jashipur after a 7–8 hour tour.' }
+    ]
   }
 ];

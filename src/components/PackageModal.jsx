@@ -63,7 +63,7 @@ export default function PackageModal({ pkg, onClose }) {
                 </span>
                 <span>•</span>
                 <span className="font-semibold text-forest-300 text-sm sm:text-base">
-                  {pkg.price} <span className="text-[10px] sm:text-xs font-normal text-cream-400">/ person</span>
+                  {pkg.price} <span className="text-[10px] sm:text-xs font-normal text-cream-400">{pkg.rates && pkg.rates.length > 0 ? '/ person' : `• ${pkg.perPerson}`}</span>
                 </span>
               </div>
             </div>
