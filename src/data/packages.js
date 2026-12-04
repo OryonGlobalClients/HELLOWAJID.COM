@@ -123,7 +123,7 @@ export const PACKAGES = [
   },
   {
     id: 'similipal-day-safari',
-    title: 'Similipal Day Safari (Jashipur Pickup & Drop)',
+    title: 'Similipal Day Safari (7 - 8 Hours)',
     duration: '7 - 8 Hours',
     durationKey: 'day-safari',
     badge: 'Full-Day Safari',
@@ -131,19 +131,19 @@ export const PACKAGES = [
     maxPrice: '₹7,500',
     perPerson: 'for 6–7 persons (Vehicle & Guide Included • Lunch Excluded)',
     image: '/images/destinations/chahala.jpg',
-    description: 'A 7 to 8 hour guided Similipal Day Safari with pickup and drop from Jashipur in a Bolero or Scorpio. Explore Maha Sala, Champa Brukhya, Uski, Barehipani & Joranda waterfalls along with Similipal flora, fauna, and tribal heritage.',
+    description: 'A 7 to 8 hour guided Similipal Day Safari for 6 to 7 persons in a Bolero or Scorpio. Explore Maha Sala, Champa Brukhya, Uski, Barehipani & Joranda waterfalls along with Similipal flora, fauna, and tribal heritage.',
     rates: [],
     highlights: [
-      'Pickup & drop from Jashipur (6–7 persons • Bolero or Scorpio)',
+      '6–7 persons • Vehicle may vary (Bolero or Scorpio)',
       'Maha Sala, Champa Brukhya & Uski, Barehipani & Joranda waterfalls',
       'Similipal flora, fauna & tribal heritage exploration',
       'Includes vehicle permission & guide charges',
       'Lunch excluded'
     ],
     itinerary: [
-      { day: 'Morning', plan: 'Pickup from Jashipur in Bolero or Scorpio (6–7 persons), vehicle permission clearance, and entry into Similipal.' },
+      { day: 'Morning', plan: 'Boarding in Bolero or Scorpio (6–7 persons), vehicle permission clearance, and entry into Similipal.' },
       { day: 'Midday', plan: 'Explore Maha Sala, Champa Brukhya, Uski Waterfall, Barehipani (1,309 ft) & Joranda (594 ft) waterfalls along with Similipal flora, fauna & tribal life (lunch excluded).' },
-      { day: 'Evening', plan: 'Scenic return drive through sal canopies and drop-off at Jashipur after a 7–8 hour tour.' }
+      { day: 'Evening', plan: 'Scenic return drive through sal canopies and tour completion after 7–8 hours.' }
     ]
   }
 ];
